@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <title>PontoPlus | Parada Inteligente</title>
+  </head>
+  <body id="home">
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="#">
+            <img src="src/images/logoicon.svg" alt="PontoPlus Logo" />
+            <span>PontoPlus</span>
+          </a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-4-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">INÍCIO</a></li>
+        <li><a href="#about">SOBRE</a></li>
+        <li><a href="#features">FUNCIONALIDADES</a></li>
+        <li><a href="#">CONTATO</a></li>
+      </ul>
+      <div class="nav__btns">
+        <a href="login.html" class="login-btn">ACESSAR SISTEMA</a>
+      </div>
+    </nav>
+    <header>
+      <div class="header__image">
+        <img src="src/images/header.png" alt="Mobilidade Urbana" />
+      </div>
+      <div class="header__content">
+        <h2>MOBILIDADE URBANA INTELIGENTE</h2>
+        <h1>Sua Próxima Parada é Conectada</h1>
+        <p>
+          Chega de incertezas. O <strong>PontoPlus</strong> utiliza IoT para monitorar frotas 
+          e fornecer o tempo estimado de chegada (ETA) em tempo real. 
+          Otimize seu dia e transforme sua experiência no transporte público.
+        </p>
+        <div class="header__btn">
+          <button>VER NO MAPA</button>
+        </div>
+        <ul class="header__socials">
+          <li>
+            <a href="https://github.com/AndreyrbSilva" target="_blank" title="GitHub Andrey"><i class="ri-github-fill"></i></a>
+          </li>
+          <li>
+            <a href="https://github.com/MatheusDeSouza" target="_blank" title="GitHub Matheus"><i class="ri-github-fill"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="ri-linkedin-fill"></i></a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="section__container about__container" id="about">
+      <div class="about__image">
+        <img src="src/images/about_concept.png" alt="Conceito PontoPlus" />
+      </div>
+      <div class="about__content">
+        <p class="section__subheader">SOBRE O PROJETO</p>
+        <h2 class="section__header">O que é o PontoPlus?</h2>
+        <p class="section__description">
+          O PontoPlus é um sistema de <strong>parada inteligente IoT</strong> criado para revolucionar o transporte público. 
+          Nossa missão é transformar a espera do ônibus — muitas vezes incerta e insegura — em uma experiência previsível e conectada.
+        </p>
+        <p class="section__description">
+          Combinamos monitoramento de frotas em tempo real com infraestrutura física inteligente para oferecer dignidade e tecnologia aos passageiros da Região Metropolitana do Recife.
+        </p>
+        <div class="about__btn">
+          <a href="#features" class="btn-link">Conheça as Tecnologias <i class="ri-arrow-right-line"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container problem__container" id="problem">
+      <div class="problem__content">
+        <p class="section__subheader">O CENÁRIO ATUAL</p>
+        <h2 class="section__header">Por que mudar?</h2>
+        <p class="section__description">
+          Na Região Metropolitana do Recife, 68% dos passageiros estão insatisfeitos com o serviço de transporte público. 
+          A falta de previsão de horários gera incerteza, e a ausência de monitoramento nas paradas aumenta o risco, 
+          com 52 assaltos a ônibus e 111 roubos a pedestres registrados nas proximidades em 2025.
+        </p>
+      </div>
+      <div class="problem__image">
+        <img src="src/images/problem.png" alt="Desafio do Transporte" />
+      </div>
+    </section>
+
+    <section class="section__container solution__container" id="solution">
+      <div class="solution__image">
+        <img src="src/images/solution_prototype.png" alt="Solução PontoPlus" />
+      </div>
+      <div class="solution__content">
+        <p class="section__subheader">INOVAÇÃO</p>
+        <h2 class="section__header">A Parada Inteligente</h2>
+        <p class="section__description">
+          O PontoPlus não é apenas um ponto de ônibus. É um dispositivo IoT integrado que transforma a infraestrutura urbana.
+          Conectamos passageiros, ônibus e cidades para garantir uma experiência mais segura, eficiente e acessível.
+        </p>
+        <div class="solution__grid">
+          <div class="solution__card">
+            <span><i class="ri-wifi-line"></i></span>
+            <h4>Conectado</h4>
+            <p>Integração total com dados da frota via 4G/IoT.</p>
+          </div>
+          <div class="solution__card">
+            <span><i class="ri-shield-check-line"></i></span>
+            <h4>Seguro</h4>
+            <p>Monitoramento ativo e resposta rápida via Botão SOS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container features__container" id="features">
+      <div class="features__header">
+        <p class="section__subheader">FUNCIONALIDADES</p>
+        <h2 class="section__header">Tecnologia a favor do passageiro</h2>
+      </div>
+      <div class="features__grid trio-grid"> <div class="features__card">
+          <div class="features__icon"><i class="ri-map-pin-time-line"></i></div>
+          <h4>Rastreamento em Tempo Real</h4>
+          <p>Saiba exatamente quando seu ônibus vai chegar (ETA) através da integração com GPS da frota.</p>
+        </div>
+        
+        <div class="features__card">
+          <div class="features__icon"><i class="ri-dashboard-3-line"></i></div>
+          <h4>Painel Interativo</h4>
+          <p>Visualize trajetos, pontos de interesse (hospitais, farmácias) e informações da linha.</p>
+        </div>
+        
+        <div class="features__card">
+          <div class="features__icon"><i class="ri-alarm-warning-line"></i></div>
+          <h4>Botão de Emergência (SOS)</h4>
+          <p>Botão SOS integrado com câmera que grava incidentes e notifica autoridades imediatamente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container team__container" id="team">
+      <h2 class="section__header">Quem faz o PontoPlus</h2>
+      <div class="team__grid">
+        <div class="team__card">
+          <img src="https://github.com/AndreyrbSilva.png" alt="Andrey Rodrigo" />
+          <h4>Andrey Rodrigo</h4>
+          <p>Frontend & Design</p>
+        </div>
+        <div class="team__card">
+          <img src="https://github.com/MatheusDeSouza.png" alt="Matheus de Souza" />
+          <h4>Matheus de Souza</h4>
+          <p>Backend & Dados</p>
+        </div>
+        <div class="team__card">
+            <img src="https://github.com/MatheusDeSouza.png" alt="Pedro Lucas" /> 
+          <h4>Pedro Lucas</h4>
+          <p>Equipe de Suporte</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+            <h4>PontoPlus</h4>
+          <p>Mobilidade Urbana Inteligente e Segura.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Links Rápidos</h4>
+          <a href="#home">Início</a>
+          <a href="#features">Funcionalidades</a>
+          <a href="#team">Equipe</a>
+        </div>
+        <div class="footer__col">
+          <h4>Projeto</h4>
+          <p>Desenvolvido para a Usina Pernambucana de Inovação.</p>
+          <p>Recife, PE - 2025</p>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2025 PontoPlus. Todos os direitos reservados.
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="src/javascript/main.js"></script>
+  </body>
+</html>
